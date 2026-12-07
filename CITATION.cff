@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this release."
+title: "Optimisers coupled with ETABS and SAP2000: review data and reproducibility benchmark"
+version: 1.0.0
+date-released: 2026-12-07
+license: MIT
+authors:
+  - family-names: Katruksa
+    given-names: Sooppasek
+    affiliation: "King Mongkut's Institute of Technology Ladkrabang"
+  - family-names: Petchsasithon
+    given-names: Arthit
+    affiliation: "King Mongkut's Institute of Technology Ladkrabang"
+keywords: [structural optimisation, ETABS, SAP2000, OAPI, reproducibility, AISC 360-16, metaheuristics]

@@ -1,0 +1,14 @@
+item,count,percent
+Program version stated,20,23
+Coupling mechanism stated (API/file),67,78
+Language stated,79,92
+Design code stated,64,74
+Who performs code checks stated,75,87
+Analyses per run stated,30,35
+Independent runs stated,19,22
+≥20 independent runs,5,6
+Computing time stated,15,17
+Shear deformation setting stated,1,1
+Second-order/P-Δ setting stated,9,10
+Published benchmark re-used,25,29
+Code or models available,3,3

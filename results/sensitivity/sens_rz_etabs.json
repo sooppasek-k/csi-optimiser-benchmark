@@ -1,0 +1,242 @@
+{
+ "D3": {
+  "V0_base": {
+   "GA (Pezeshk 2000)": {
+    "analysis_ret": 0,
+    "weight_lb": 18792.0,
+    "ratio_max": 0.9505319393539099,
+    "drift_max": 0.0006934613382003066,
+    "drift_ratio_to_limit": null,
+    "roof_ux_in": 0.2244388764028259,
+    "messages": []
+   },
+   "ACO (Camp 2005)": {
+    "analysis_ret": 0,
+    "weight_lb": 18792.0,
+    "ratio_max": 0.9505319393539099,
+    "drift_max": 0.0006934613382003066,
+    "drift_ratio_to_limit": null,
+    "roof_ux_in": 0.2244388764028259,
+    "messages": []
+   },
+   "HS (Degertekin 2008)": {
+    "analysis_ret": 0,
+    "weight_lb": 18252.0,
+    "ratio_max": 1.0067593985237828,
+    "drift_max": 0.000789649637211558,
+    "drift_ratio_to_limit": null,
+    "roof_ux_in": 0.2530533227767332,
+    "messages": []
+   }
+  },
+  "V2_rz05": {
+   "GA (Pezeshk 2000)": {
+    "analysis_ret": 0,
+    "weight_lb": 18792.0,
+    "ratio_max": 0.8907135675824818,
+    "drift_max": 0.0006153225040316783,
+    "drift_ratio_to_limit": null,
+    "roof_ux_in": 0.20408288039310873,
+    "messages": []
+   },
+   "ACO (Camp 2005)": {
+    "analysis_ret": 0,
+    "weight_lb": 18792.0,
+    "ratio_max": 0.8907135675824818,
+    "drift_max": 0.0006153225040316783,
+    "drift_ratio_to_limit": null,
+    "roof_ux_in": 0.20408288039310873,
+    "messages": []
+   },
+   "HS (Degertekin 2008)": {
+    "analysis_ret": 0,
+    "weight_lb": 18252.0,
+    "ratio_max": 0.9451619688012552,
+    "drift_max": 0.0007151130807912952,
+    "drift_ratio_to_limit": null,
+    "roof_ux_in": 0.23189268594533907,
+    "messages": []
+   }
+  },
+  "V3_rz10": {
+   "GA (Pezeshk 2000)": {
+    "analysis_ret": 0,
+    "weight_lb": 18792.0,
+    "ratio_max": 0.8881986632445442,
+    "drift_max": 0.0005457866901603734,
+    "drift_ratio_to_limit": null,
+    "roof_ux_in": 0.1871708903034072,
+    "messages": []
+   },
+   "ACO (Camp 2005)": {
+    "analysis_ret": 0,
+    "weight_lb": 18792.0,
+    "ratio_max": 0.8881986632445442,
+    "drift_max": 0.0005457866901603734,
+    "drift_ratio_to_limit": null,
+    "roof_ux_in": 0.1871708903034072,
+    "messages": []
+   },
+   "HS (Degertekin 2008)": {
+    "analysis_ret": 0,
+    "weight_lb": 18252.0,
+    "ratio_max": 0.9506161466921262,
+    "drift_max": 0.0006453928208128804,
+    "drift_ratio_to_limit": null,
+    "roof_ux_in": 0.21380598698916886,
+    "messages": []
+   }
+  }
+ },
+ "D10": {
+  "V0_base": {
+   "GA (Pezeshk 2000)": {
+    "analysis_ret": 0,
+    "weight_lb": 65136.0,
+    "ratio_max": 0.9685400457681035,
+    "drift_max": 0.0033005051958623723,
+    "drift_ratio_to_limit": 0.9901515587587116,
+    "roof_ux_in": 3.8889525416143753,
+    "messages": []
+   },
+   "ACO (Camp 2005)": {
+    "analysis_ret": 0,
+    "weight_lb": 62562.0,
+    "ratio_max": 0.9864501454592044,
+    "drift_max": 0.0037168850166481118,
+    "drift_ratio_to_limit": 1.1150655049944334,
+    "roof_ux_in": 4.238428666552368,
+    "messages": []
+   },
+   "HS (Degertekin 2008)": {
+    "analysis_ret": 0,
+    "weight_lb": 61800.0,
+    "ratio_max": 1.0350154816208714,
+    "drift_max": 0.003235126779219799,
+    "drift_ratio_to_limit": 0.9705380337659396,
+    "roof_ux_in": 4.124709853463736,
+    "messages": []
+   }
+  },
+  "V2_rz05": {
+   "GA (Pezeshk 2000)": {
+    "analysis_ret": 0,
+    "weight_lb": 65136.0,
+    "ratio_max": 0.9020616146708631,
+    "drift_max": 0.0029215721567263145,
+    "drift_ratio_to_limit": 0.8764716470178943,
+    "roof_ux_in": 3.459046460905888,
+    "messages": []
+   },
+   "ACO (Camp 2005)": {
+    "analysis_ret": 0,
+    "weight_lb": 62562.0,
+    "ratio_max": 0.9207201740638051,
+    "drift_max": 0.0033300684257100252,
+    "drift_ratio_to_limit": 0.9990205277130075,
+    "roof_ux_in": 3.792739148523431,
+    "messages": []
+   },
+   "HS (Degertekin 2008)": {
+    "analysis_ret": 0,
+    "weight_lb": 61800.0,
+    "ratio_max": 0.9813183824887577,
+    "drift_max": 0.002846307712963381,
+    "drift_ratio_to_limit": 0.8538923138890142,
+    "roof_ux_in": 3.6729033208993447,
+    "messages": []
+   }
+  },
+  "V3_rz10": {
+   "GA (Pezeshk 2000)": {
+    "analysis_ret": 0,
+    "weight_lb": 65136.0,
+    "ratio_max": 0.9251376237147342,
+    "drift_max": 0.0025972831201341814,
+    "drift_ratio_to_limit": 0.7791849360402544,
+    "roof_ux_in": 3.0932807353396994,
+    "messages": []
+   },
+   "ACO (Camp 2005)": {
+    "analysis_ret": 0,
+    "weight_lb": 62562.0,
+    "ratio_max": 0.9455277912408592,
+    "drift_max": 0.0030136085252179135,
+    "drift_ratio_to_limit": 0.904082557565374,
+    "roof_ux_in": 3.4096821566675395,
+    "messages": []
+   },
+   "HS (Degertekin 2008)": {
+    "analysis_ret": 0,
+    "weight_lb": 61800.0,
+    "ratio_max": 0.9911616539496986,
+    "drift_max": 0.00252572665661964,
+    "drift_ratio_to_limit": 0.7577179969858919,
+    "roof_ux_in": 3.287215144170518,
+    "messages": []
+   }
+  }
+ },
+ "D24": {
+  "V0_base": {
+   "ACO (Camp 2005)": {
+    "analysis_ret": 0,
+    "weight_lb": 220416.0,
+    "ratio_max": 0.7767532579344645,
+    "drift_max": 0.0030683402235893997,
+    "drift_ratio_to_limit": 0.9205020670768198,
+    "roof_ux_in": 9.36409901234358,
+    "messages": []
+   },
+   "HS (Degertekin 2008)": {
+    "analysis_ret": 0,
+    "weight_lb": 214896.0,
+    "ratio_max": 0.7577301104509491,
+    "drift_max": 0.0032912799895715487,
+    "drift_ratio_to_limit": 0.9873839968714645,
+    "roof_ux_in": 9.939961818219324,
+    "messages": []
+   }
+  },
+  "V2_rz05": {
+   "ACO (Camp 2005)": {
+    "analysis_ret": 0,
+    "weight_lb": 220416.0,
+    "ratio_max": 0.71236209769804,
+    "drift_max": 0.00262841209351386,
+    "drift_ratio_to_limit": 0.788523628054158,
+    "roof_ux_in": 8.149227739030211,
+    "messages": []
+   },
+   "HS (Degertekin 2008)": {
+    "analysis_ret": 0,
+    "weight_lb": 214896.0,
+    "ratio_max": 0.6299986699331743,
+    "drift_max": 0.0028068206024918635,
+    "drift_ratio_to_limit": 0.842046180747559,
+    "roof_ux_in": 8.579261263758426,
+    "messages": []
+   }
+  },
+  "V3_rz10": {
+   "ACO (Camp 2005)": {
+    "analysis_ret": 0,
+    "weight_lb": 220416.0,
+    "ratio_max": 0.7241053562626909,
+    "drift_max": 0.00226979598379475,
+    "drift_ratio_to_limit": 0.6809387951384249,
+    "roof_ux_in": 7.136540336617646,
+    "messages": []
+   },
+   "HS (Degertekin 2008)": {
+    "analysis_ret": 0,
+    "weight_lb": 214896.0,
+    "ratio_max": 0.6461951647760473,
+    "drift_max": 0.0024040354462387067,
+    "drift_ratio_to_limit": 0.721210633871612,
+    "roof_ux_in": 7.437394559381948,
+    "messages": []
+   }
+  }
+ }
+}

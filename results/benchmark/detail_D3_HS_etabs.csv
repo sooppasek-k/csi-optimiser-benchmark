@@ -1,0 +1,16 @@
+Story,Label,UniqueName,DesignType,DesignSect,Status,PMMCombo,PMMRatio,PRatio,MMajRatio,MMinRatio,VMajCombo,VMajRatio,VMinCombo,VMinRatio
+Story3,C1,C3_0,Column,W10X54,No Message,U(C),0.839,0.048,0.791,0,U,0.317,U,0
+Story3,C2,C3_1,Column,W10X54,No Message,U(C),0.285,0.249,0.036,0,U,0.016,U,0
+Story3,C3,C3_2,Column,W10X54,No Message,U(C),0.89,0.049,0.841,0,U,0.333,U,0
+Story2,C1,C2_0,Column,W10X54,No Message,U(C),0.673,0.099,0.574,0,U,0.241,U,0
+Story2,C2,C2_1,Column,W10X54,No Message,U(C),0.573,0.485,0.088,0,U,0.042,U,0
+Story2,C3,C2_2,Column,W10X54,No Message,U(C),0.796,0.202,0.594,0,U,0.292,U,0
+Story1,C1,C1_0,Column,W10X54,No Message,U(C),0.661,0.32,0.341,0,U,0.103,U,0
+Story1,C2,C1_1,Column,W10X54,No Message,U(C),0.911,0.782,0.129,0,U,0.059,U,0
+Story1,C3,C1_2,Column,W10X54,No Message,U(C),0.822,0.33,0.492,0,U,0.199,U,0
+Story3,B1,B3_0,Beam,W21X62,No Message,U(C),1.011,0.027,0.983,0,U,0.314,U,0
+Story3,B2,B3_1,Beam,W21X62,No Message,U(C),0.99,0.026,0.964,0,U,0.311,U,0
+Story2,B1,B2_0,Beam,W21X62,No Message,(T),0.902,0.001,0.901,0,U,0.3,U,0
+Story2,B2,B2_1,Beam,W21X62,No Message,(T),0.845,0.003,0.842,0,U,0.292,U,0
+Story1,B1,B1_0,Beam,W21X62,No Message,(T),0.96,0.005,0.955,0,U,0.308,U,0
+Story1,B2,B1_1,Beam,W21X62,No Message,(T),0.862,0.006,0.856,0,U,0.295,U,0
