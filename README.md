@@ -25,7 +25,8 @@ the scripts that build the benchmark frames in **ETABS 21 and SAP2000 25 through
 | `results/sensitivity/` | Sensitivity runs (`sens_*.json`; `sensitivity_long.csv` is the tidy table behind Table 4) |
 | `results/opt/` | `opt_all.zip`: one JSON per optimiser run (best design, weight, feasibility, convergence history); `optimiser_runs.csv` and `optimiser_summary.csv` (Table 5) |
 | `results/recheck/` | Best design of each optimiser checked in ETABS and SAP2000, with and without shear deformation (Table 6) |
-| `recheck.py` | Rebuilds the best optimiser designs in ETABS and SAP2000 || `run_opt_shear.py` | v1.1: the D10 and D24 runs repeated with shear deformation included (Section 5.4); writes one JSON per run to `results/opt_shear/` |
+| `recheck.py` | Rebuilds the best optimiser designs in ETABS and SAP2000 |
+| `run_opt_shear.py` | v1.1: the D10 and D24 runs repeated with shear deformation included (Section 5.4); writes one JSON per run to `results/opt_shear/` |
 | `recheck_shear.py` | v1.1: checks the best shear-included design of each method in ETABS and SAP2000; reads `results/opt_shear/*.json` |
 | `results/opt_shear_all.zip`, `results/optimiser_runs_shear.csv`, `results/optimiser_summary_shear.csv` | v1.1: runs optimised with shear deformation included (Table 7); unzip `opt_shear_all.zip` into `results/opt_shear/` before running `recheck_shear.py` |
 | `results/recheck_shear_compare.txt` | v1.1: best shear-included design of each method checked in ETABS and SAP2000 (Table 7) |
